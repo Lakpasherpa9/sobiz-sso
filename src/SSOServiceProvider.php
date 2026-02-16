@@ -5,6 +5,7 @@ namespace Sobiz\LaravelSSO;
 use Illuminate\Support\ServiceProvider;
 use Sobiz\LaravelSSO\Console\InstallCommand;
 use Sobiz\LaravelSSO\Console\ConfigCommand;
+use Sobiz\LaravelSSO\Console\UninstallCommand;
 use Sobiz\LaravelSSO\Http\Middleware\VerifyJWT;
 
 class SSOServiceProvider extends ServiceProvider
@@ -54,6 +55,7 @@ class SSOServiceProvider extends ServiceProvider
             $this->commands([
                 InstallCommand::class,
                 ConfigCommand::class,
+                UninstallCommand::class,
             ]);
         }
 
